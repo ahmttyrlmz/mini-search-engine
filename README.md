@@ -2,6 +2,8 @@
 
 A dependency-free educational search engine using an inverted index, BM25 and log-scaled TF-IDF. The interface displays individual term contributions to each ranking score.
 
+**[Live demo](https://ahmttyrlmz.github.io/labs/search/)** · Search for `huffman` and switch between BM25 and TF-IDF to compare the ranking scores.
+
 ## Run
 
 ```sh
